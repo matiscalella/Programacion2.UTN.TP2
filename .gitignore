@@ -1,0 +1,34 @@
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IntelliJ/VSCode si los abrís también
+.idea/
+*.iml
+.vscode/
+
+# Compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Archivos generados por NetBeans
+nbproject/private/
+build/
+dist/
+
+# Archivos de sistema
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
